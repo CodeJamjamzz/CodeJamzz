@@ -58,9 +58,32 @@ const Experience = () => {
                       {item.title}
                     </h3>
                     <p className="text-neon-blue font-medium mb-4">{item.company}</p>
-                    <p className="text-slate-400 leading-relaxed text-sm">
-                      {item.description}
-                    </p>
+                    {Array.isArray(item.description) ? (
+                      <ul className="list-disc space-y-3 pl-5 text-justify text-sm leading-relaxed text-slate-400 marker:text-neon-cyan">
+                        {item.description.map((point) => (
+                          <li key={point}>{point}</li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p className="text-slate-400 leading-relaxed text-sm">
+                        {item.description}
+                      </p>
+                    )}
+                    {item.certificate && (
+                      <a
+                        href={item.certificate}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-6 block overflow-hidden rounded-xl border border-white/10 bg-white/5 focus-visible:outline-2 focus-visible:outline-neon-cyan"
+                      >
+                        <img
+                          src={item.certificate}
+                          alt={`${item.company} certificate for ${item.title}`}
+                          loading="lazy"
+                          className="max-h-64 w-full object-contain"
+                        />
+                      </a>
+                    )}
                   </div>
                 </div>
                 <div className="md:w-1/2" />

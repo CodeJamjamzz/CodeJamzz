@@ -39,16 +39,17 @@ const Certifications = () => {
               whileHover={{ y: -5, scale: 1.02 }}
               className="glass rounded-2xl border-white/5 hover:border-white/20 transition-all duration-500 group relative overflow-hidden flex flex-col"
             >
-              {/* Certification Image */}
-              <div className="relative h-40 overflow-hidden">
-                <img 
-                  src={cert.image} 
-                  alt={cert.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-60" />
-              </div>
+              {cert.image && (
+                <div className="relative h-40 overflow-hidden">
+                  <img
+                    src={cert.image}
+                    alt={cert.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-60" />
+                </div>
+              )}
 
               <div className="p-6 relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-neon-blue/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
