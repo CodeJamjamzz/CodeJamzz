@@ -433,7 +433,7 @@ export const experience = [
   {
     title: "Machine Learning Intern",
     company: "Flyrank AI",
-    period: "October 2026 - Present",
+    period: "October 2026 - December 2026",
     description: [
       "Designed and conducted an applied machine learning study to identify early signals of declining search traffic, using exploratory data analysis to assess candidate features and define a measurable prediction target.",
       "Processed 9.8 million daily search records with Python, pandas, and DuckDB SQL to build a modeling dataset of 2,888 pages. Engineered features from clicks, impressions, click-through rate, and search position, and separated feature and outcome windows to prevent data leakage.",
