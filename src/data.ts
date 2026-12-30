@@ -41,6 +41,7 @@ import ml_healthcare from "./images/projects/ml_healthcare_ai.png";
 import wave_img from "./images/projects/wave.png";
 import asean_img from "./images/projects/asean.jpg";
 import philnits_img from "./images/projects/philnits.jpg";
+import aws_ai from "./images/certificates/aws-ai.png";
 
 export const personalInfo = {
   name: "Jamiel Kyne R. Pinca",
@@ -273,6 +274,15 @@ export const certifications = [
     icon: Award,
     link: "https://philnits.org/passers-fe/",
     image: philnits_img,
+  },
+  {
+    id: 11,
+    title: "AWS Certified AI Practitioner)",
+    issuer: "AWS",
+    date: "2026",
+    icon: Award,
+    link: "https://www.credly.com/badges/804c2df2-327b-4b84-8ed6-a825e0f57c99",
+    image: aws_ai,
   },
   {
     id: 1,
